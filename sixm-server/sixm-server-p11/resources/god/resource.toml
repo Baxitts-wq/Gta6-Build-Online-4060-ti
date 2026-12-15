@@ -1,4 +1,0 @@
-description = "God mode for admins: /god"
-version = "1.0"
-server_scripts = ["server.luau"]
-client_scripts = ["client.luau"]

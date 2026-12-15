@@ -21,11 +21,9 @@ Build perso prêt à jouer, profil 4060 Ti 8 Go : LarpCity (wrapper), Kerosene o
 
 ## Jouer ensemble (SixM — multi communautaire, pas l'online officiel)
 
-SixM est **déjà installé** dans ce build (`Larp\bin\mods\sixm.dll` + `sixm_host.dll`) et le serveur est fourni (`sixm-server\`).
-
-1. **Hôte** : lance `Heberger-SixM.cmd` (il affiche ton IP locale et démarre le serveur). Autorise-le dans le pare-feu si Windows demande.
-2. **Les deux joueurs** : lancent le jeu avec `Jouer-Fox-Online.cmd`, puis **F8** en jeu → choisir le serveur de l'hôte (même IP locale / protocole `p11`). La console est sur **F9** (commande `connect`).
-3. Même version du build des deux côtés. Le multi est communautaire : Kerosene reste solo et certains mods peuvent ne pas suivre en ligne — tester sur une copie du profil.
+1. Les deux joueurs : installe SixM avec `SixM-Windows-Launcher.zip` (https://github.com/traidy2222/sixm/releases/latest), lance `launcher.bat` et pointe-le sur ce dossier. Sinon, copie `sixm.dll` et `sixm_host.dll` (de `sixm-mod-p11.zip`) dans `Larp\mods\`.
+2. Un joueur héberge : télécharge `sixm-server-p11.zip` (même page Releases), lance le serveur, note l'IP locale (ex. `192.168.x.x`) — ouvre le port indiqué dans le pare-feu.
+3. En jeu : **F8** → rejoindre le serveur de l'hôte (même protocole `p11`). Les deux joueurs doivent avoir la même version du build.
 
 ## Rollback / dépannage
 

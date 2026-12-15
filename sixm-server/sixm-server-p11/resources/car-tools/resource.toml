@@ -1,4 +1,0 @@
-description = "Repair or right the car you drive"
-version = "1.0"
-server_scripts = ["server.luau"]
-client_scripts = ["client.luau"]

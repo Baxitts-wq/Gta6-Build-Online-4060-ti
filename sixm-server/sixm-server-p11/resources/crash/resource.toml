@@ -1,3 +1,0 @@
-description = "Validated fatal-event metadata and bounded acknowledgments; no raw crash text"
-version = "1.2"
-server_scripts = ["server.luau"]
