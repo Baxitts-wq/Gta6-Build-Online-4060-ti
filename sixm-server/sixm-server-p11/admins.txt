@@ -1,0 +1,5 @@
+# The players who may run restricted commands (such as /say): a player's key
+# a line, with what follows a # ignored. On a server that requires Fluxer, a
+# line can also be a Fluxer account, fluxer:<id>, which counts from any PC.
+# `admin add <player>` and `admin remove <player>`, typed into the running
+# server, change this file.
