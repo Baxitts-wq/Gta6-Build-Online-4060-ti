@@ -1,0 +1,3 @@
+# Kerosene loadouts: name|weapon hashes (hex), any order. Edit freely while the game is closed.
+Loadout 1|D1882243,1FEF3CBD,5875B5DC,40C2BFB8,C24E18BF
+Loadout 2|62315124,DD26FA33,362C337E,6B992EEE,C24E18BF

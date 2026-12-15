@@ -1,0 +1,15 @@
+# Cache pipelines (rebuilt locally)
+Larp/cache/
+# Saves personnelles
+PlayerData/
+Larp/data/
+# Journaux et preuves
+proofs/
+*.log
+current-run.json
+# Fichiers perso
+Larp/bin/larp.exe.backup-*
+Larp/bin/larp.exe.ramp-build
+Larp/mods/Kerosene.asi.backup-*
+Larp/mods/Kerosene.asi.foxbuild-*
+Larp/mods/disabled/
