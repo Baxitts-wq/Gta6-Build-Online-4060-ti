@@ -1,4 +1,4 @@
-# PowerShell 5, Start-Fox-Online.ps1 - Fox Hybrid / RC4 build profile for RTX 4060 Ti 8 GB.
+﻿# PowerShell 5, Start-Fox-Online.ps1 - Fox Hybrid / RC4 build profile for RTX 4060 Ti 8 GB.
 # Portable: everything is relative to this script. Your own game files are required (not shipped here).
 param(
     [int]$StreamBudgetMB = 3000,
@@ -53,8 +53,9 @@ if ($FrameGeneration2x) {
 $env:LARP_RESIDENCY_ALIAS_POOL = '1'
 $env:LARP_MAP_STREAM_RESERVE   = '0'
 $env:LARP_HEAP_COALESCE        = '0'
-$env:LARP_KEEP_WORLD_LOAD      = '0'
+$env:LARP_KEEP_WORLD_LOAD      = '1'
 
 $args_ = @('run', "`"$title`"", '--execute', '--stream-budget', [string]$StreamBudgetMB, '--card-budget', [string]$CardBudgetMB, '--', '-skipToIIS')
 $p = Start-Process -FilePath (Join-Path $bin 'larp.exe') -ArgumentList $args_ -WorkingDirectory $root -PassThru
 Write-Output "Fox Hybrid - PID $($p.Id). Close this window to stop the script, not the game."
+
