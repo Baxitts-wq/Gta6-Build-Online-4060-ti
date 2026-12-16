@@ -13,7 +13,7 @@ Port story-mode pour GTA VI (build Xbox Series 1.0.2.1), profil RTX 4060 Ti 8 Go
 - Titre de fenÃªtre et journal : **Mr.Benkhriza**.
 - Kerosene 0.11.1-alpha (officiel) + ViceHook 0.3.3 fournis dans `Larp\mods\`.
 - Commandes AZERTY, camÃ©ra souris directe, tir/visÃ©e instantanÃ©s, FG interne DLSS 2x (empilable avec Lossless Scaling Ã—2 via `Ctrl+Alt+S`).
-- Profil 8 Go : budget streaming 2500 Mio, cible carte 6200 Mio, alias pool activÃ©.
+- Profil 8 Go : budget streaming 3000 Mio, cible carte 6200 Mio, alias pool activÃ©.
 
 ## Installation
 
@@ -38,5 +38,6 @@ Port story-mode pour GTA VI (build Xbox Series 1.0.2.1), profil RTX 4060 Ti 8 Go
 ## Licences
 
 LarpCity : GPL-3.0-or-later. Kerosene : MIT. ViceHook : MIT. Voir les fichiers `LICENSE` / notices dans `Larp\`.
+
 
 
