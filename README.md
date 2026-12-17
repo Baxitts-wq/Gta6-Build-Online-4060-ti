@@ -51,3 +51,6 @@ LarpCity : GPL-3.0-or-later. Kerosene : MIT. ViceHook : MIT. Voir les fichiers `
 
 - Port v1.4 #5690 (17/12) : pression memoire passee a chaque frame, heaps textures 32 Mo sur cartes <10 Gio, marge budget 1/32 (min 160 Mo), plancher pager 2400 Mo. Binaire E3DCA700.
 
+
+- Correctif 17/12 : suppression d'un appel duplique a l'allocateur de textures dans le port #5690 (32 Mo effectif sur <10 Gio). Binaire 497CC443.
+
