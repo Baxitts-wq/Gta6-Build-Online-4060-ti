@@ -48,3 +48,6 @@ LarpCity : GPL-3.0-or-later. Kerosene : MIT. ViceHook : MIT. Voir les fichiers `
 
 - Ports v1.4 (17/12) : #2416 (reutilisation list7, keep_pipeline sous un verrou, SentObjects TLS, skip viewed vide) et #3751 (LARP_OPT_RECORD_PRIORITY=1 actif dans le lanceur). Binaire 7F57788F. Mesure A81ADCD2 30 min : 21,07 FPS moyens natifs (16,7-26,6), VRAM 6,5->7,1 Go pour ~6,6 Go de budget, aucun crash.
 
+
+- Port v1.4 #5690 (17/12) : pression memoire passee a chaque frame, heaps textures 32 Mo sur cartes <10 Gio, marge budget 1/32 (min 160 Mo), plancher pager 2400 Mo. Binaire E3DCA700.
+
