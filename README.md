@@ -42,3 +42,6 @@ LarpCity : GPL-3.0-or-later. Kerosene : MIT. ViceHook : MIT. Voir les fichiers `
 
 
 
+
+- Ports v1.4-rc.1 supplémentaires (17/12) : comptage des draws par liste au lieu d'un atomique partagé (#6453), seconde chance des vues gardées redemandées (#3438), rétention du warm manifest à travers les réglages runtime (#6640/#6448). Binaire A81ADCD2.
+
