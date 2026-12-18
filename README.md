@@ -79,5 +79,7 @@ LarpCity : GPL-3.0-or-later. Kerosene : MIT. ViceHook : MIT. Voir les fichiers `
 - 18/12 : blocs D3D12MA 4 Mo sur cartes <10 Gio (au lieu de 8 Mo) pour reduire encore la VRAM libre piegee. Binaire 9B1335AB.
 
 
-- 18/12 : LARP_FAST_MATH=1 active (patch Yotikz fast_math) + blocs 4 Mo + mips 64 Mo + heap direct BAR. Binaire 2C3CECA8 (re-traduction shaders unique au 1er lancement).
+
+
+- 18/12 : LARP_FAST_MATH teste puis retire : la modification du traducteur force la recompilation complete des 84 000 pipelines (tres long, >30 min, seulement 500 shaders/460 blobs en 10 min) ; patch conserve G:/GtaBench/fastmath-yotikz-v2.13.patch (experimental). Binaire actif 9B1335AB (blocs 4 Mo, mips 64 Mo, heap direct Resizable BAR).
 
