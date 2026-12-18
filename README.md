@@ -83,3 +83,6 @@ LarpCity : GPL-3.0-or-later. Kerosene : MIT. ViceHook : MIT. Voir les fichiers `
 
 - 18/12 : LARP_FAST_MATH teste puis retire : la modification du traducteur force la recompilation complete des 84 000 pipelines (tres long, >30 min, seulement 500 shaders/460 blobs en 10 min) ; patch conserve G:/GtaBench/fastmath-yotikz-v2.13.patch (experimental). Binaire actif 9B1335AB (blocs 4 Mo, mips 64 Mo, heap direct Resizable BAR).
 
+
+- 18/12 soir : fast_math active (LARP_FAST_MATH=1, patch Yotikz) avec cache de pipelines pre-traduite (24,3 Go) ; binaire 1B75EB31 + blocs 4 Mo + mips 64 Mo + heap direct BAR. Mesure 30 min monde : 20,45 fps moyens (17,6-21,8), CPU-bound (~9 000 draws, attente GPU 6-10 ms sur 48 ms).
+
