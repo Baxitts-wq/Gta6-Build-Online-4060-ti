@@ -54,3 +54,6 @@ LarpCity : GPL-3.0-or-later. Kerosene : MIT. ViceHook : MIT. Voir les fichiers `
 
 - Correctif 17/12 : suppression d'un appel duplique a l'allocateur de textures dans le port #5690 (32 Mo effectif sur <10 Gio). Binaire 497CC443.
 
+
+- 18/12 : blocs D3D12MA 8 Mo sur cartes <10 Gio (au lieu de 32 Mo) pour reduire la VRAM libre piegee dans les heaps (1,7 Go observes sur session longue). Binaire 50808E32.
+
