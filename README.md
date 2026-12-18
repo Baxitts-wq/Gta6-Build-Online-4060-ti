@@ -57,3 +57,6 @@ LarpCity : GPL-3.0-or-later. Kerosene : MIT. ViceHook : MIT. Voir les fichiers `
 
 - 18/12 : blocs D3D12MA 8 Mo sur cartes <10 Gio (au lieu de 32 Mo) pour reduire la VRAM libre piegee dans les heaps (1,7 Go observes sur session longue). Binaire 50808E32.
 
+
+- 18/12 : port v1.4 #6364 adapte a la base : cache des index RT decodes par BLAS ALLOW_UPDATE reutilise sur les updates en place (supprime ~100-150 dispatchs/frame). Binaire 75779725.
+
