@@ -67,3 +67,6 @@ LarpCity : GPL-3.0-or-later. Kerosene : MIT. ViceHook : MIT. Voir les fichiers `
 - 18/12 : optimisations soutirees de Yotikz v2.13 : heap graphique ecrit en place via Resizable BAR (heap GPU_UPLOAD, plus de copies copy queue) et LARP_FAST_MATH=1 (produit/conversion 16 bits hote dans les shaders). Binaire F2E9CAC1.
 
 
+
+- 18/12 : LARP_FAST_MATH retire du build par defaut (cela forcait une re-traduction complete des shaders) ; patch conserve dans G:/GtaBench/fastmath-yotikz-v2.13.patch. Heap direct Resizable BAR conserve. Binaire EB0432D9.
+
