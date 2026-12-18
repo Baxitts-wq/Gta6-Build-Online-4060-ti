@@ -71,5 +71,7 @@ LarpCity : GPL-3.0-or-later. Kerosene : MIT. ViceHook : MIT. Voir les fichiers `
 - 18/12 : LARP_FAST_MATH retire du build par defaut (cela forcait une re-traduction complete des shaders) ; patch conserve dans G:/GtaBench/fastmath-yotikz-v2.13.patch. Heap direct Resizable BAR conserve. Binaire EB0432D9.
 
 
-- 18/12 : budget de streaming dynamique (adapte de Yotikz v2.12 stream_follow) : le pool et les categories du titre suivent le budget systeme et l'usage carte (baisse 256 Mo max/2s si depassement, remonte 128 Mo si marge, jamais sous moitie/1 Go), LARP_STREAM_FOLLOW=0 pour couper. Binaire DE4CA8CF.
+
+
+- 18/12 : test de stream_follow (Yotikz) non concluant : baisse le pool jusqu'a 1500 Mo sans gagner de FPS (22,7) -> retire, binaire EB0432D9 (heap direct seul) replace.
 
