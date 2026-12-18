@@ -78,3 +78,6 @@ LarpCity : GPL-3.0-or-later. Kerosene : MIT. ViceHook : MIT. Voir les fichiers `
 
 - 18/12 : blocs D3D12MA 4 Mo sur cartes <10 Gio (au lieu de 8 Mo) pour reduire encore la VRAM libre piegee. Binaire 9B1335AB.
 
+
+- 18/12 : LARP_FAST_MATH=1 active (patch Yotikz fast_math) + blocs 4 Mo + mips 64 Mo + heap direct BAR. Binaire 2C3CECA8 (re-traduction shaders unique au 1er lancement).
+
