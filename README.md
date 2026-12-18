@@ -75,3 +75,6 @@ LarpCity : GPL-3.0-or-later. Kerosene : MIT. ViceHook : MIT. Voir les fichiers `
 
 - 18/12 : test de stream_follow (Yotikz) non concluant : baisse le pool jusqu'a 1500 Mo sans gagner de FPS (22,7) -> retire, binaire EB0432D9 (heap direct seul) replace.
 
+
+- 18/12 : blocs D3D12MA 4 Mo sur cartes <10 Gio (au lieu de 8 Mo) pour reduire encore la VRAM libre piegee. Binaire 9B1335AB.
+
