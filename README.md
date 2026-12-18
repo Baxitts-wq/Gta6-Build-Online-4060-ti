@@ -60,3 +60,6 @@ LarpCity : GPL-3.0-or-later. Kerosene : MIT. ViceHook : MIT. Voir les fichiers `
 
 - 18/12 : port v1.4 #6364 adapte a la base : cache des index RT decodes par BLAS ALLOW_UPDATE reutilise sur les updates en place (supprime ~100-150 dispatchs/frame). Binaire 75779725.
 
+
+- 18/12 : #6757 adapte : suppression des barrieres UAV globales redondantes dans give_sizes (post-build RT). Binaire 94369926.
+
