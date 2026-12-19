@@ -1,10 +1,10 @@
-﻿# Étude du parcours : finir GTA VI sur PC avec le port Mr.Benkhriza
+# Étude du parcours : finir GTA VI sur PC avec le port Mr.Benkhriza
 
 **Langue :** [Français](ETUDE.md) | [English](STUDY.md)
 
-> Récit et témoignage de **Baxi**, développeur.  
+> Récit et témoignage de **Baxitts-WQ** (Baxi), développeur.  
 > Ce document n'est pas une fiche technique : c'est l'étude de ce que j'ai vécu, de la première ligne noire à l'écran 100 %, en passant par les bugs, les nuits blanches et les missions qui m'ont marqué.  
-> *Mr.Benkhriza* est le nom du port (et de la fenêtre du jeu) ; moi, je suis Baxi, le gars derrière.
+> *Mr.Benkhriza* est le nom du port (et de la fenêtre du jeu) ; moi, je suis Baxitts-WQ (Baxi), le gars derrière.
 
 ---
 
@@ -106,7 +106,7 @@ C'est pour ça que j'ai voulu débloquer les cosmétiques (sans les vêtements d
 ## 8. L'histoire : mon avis sans langue de bois
 
 ### Les personnages
-**Lucia et Jason** sont bons, **Mattia** pas trop. Mais mes préférées, ce sont les missions avec **Dre'Quan**. C'était vraiment le meilleur moment du jeu : ces missions dans le monde dit « légal », le délire de célébrité, Jason qui peut continuer à faire son truc, et surtout **c'est drôle**. Contrairement à Raoul et les autres, là au moins tu te marres, tu rigoles. Je crois que c'était la partie la plus réaliste de GTA.
+**Lucia Caminos et Jason Duval** sont bons, **Mattia Tauro** pas trop. Mais mes préférées, ce sont les missions avec **Dre'Quan Priest** (le label Only Raw Records avec Boobie Ike et le duo Real Dimez : *Top Billing*, *Ride Or Die*, *Cooties*, *Photo/Shoot*, *Watch It*, *Fresh Evidence*, *Headliners*…). C'était vraiment le meilleur moment du jeu : ces missions dans le monde dit « légal », le délire de célébrité, Jason qui peut continuer à faire son truc, et surtout **c'est drôle**. Contrairement à Raul Bautista et les autres, là au moins tu te marres, tu rigoles. Je crois que c'était la partie la plus réaliste de GTA.
 
 ### Les braquages
 Franchement, les braquages et tout, c'est de la merde. Il y a mille flics, tu es là avec ton bus, tu les encules, t'as des bombes… C'est con, je te jure, mais que veux-tu faire ? Ce n'est pas ça qui sauve l'histoire.
@@ -114,11 +114,11 @@ Franchement, les braquages et tout, c'est de la merde. Il y a mille flics, tu es
 ### La fin
 J'ai eu **la meilleure des fins**. Dès le début, je m'étais dit : ce jeu, je peux devenir psychopathe avant une fin de merde, laisse-moi faire ce que je veux. C'est un GTA, gros. À l'époque de GTA IV, Liberty City, tu allais à l'hôpital, au commissariat, tu fusillais tout le monde, t'étais à l'aise. C'est ça que je veux revivre dans un GTA. Avec le mode menu, j'ai donc enlevé des profils et gardé le meilleur, même si j'ai tué tellement de citoyens au passage. C'était mieux comme ça.
 
-Ce qui me reste en travers, c'est **la vengeance**. Rockstar, tous leurs jeux ont une vengeance, et là elle n'est pas complète : **Valentina**, **Perez**, **Ramirez** le policier, **l'Italien** multimillionnaire… On ne retrouve pas tout le monde, on ne se venge pas comme on voudrait. Pour tuer un multimillionnaire de ce genre, c'était très dur — presque impossible.
+Ce qui me reste en travers, c'est **la vengeance**. Rockstar, tous leurs jeux ont une vengeance, et là elle n'est pas complète : **Valentina**, **Giorgio Gallo** (l'Italien multimillionnaire, « Gigi »), le capitaine **Aldo Méndez** (le flic corrompu)… On ne retrouve pas tout le monde, on ne se venge pas comme on voudrait. Pour tuer un multimillionnaire de ce genre, c'était très dur — presque impossible.
 
 Et puis il y a **l'après**. GTA V, tu as l'option C, les trois protagonistes se vengent, tu es à l'aise, et après la fin tu peux continuer à vivre dans le monde. **RDR2**, tu restes avec **John Marston** : c'est l'épilogue qui rend la série incroyable, pas seulement la fin d'Arthur. Dans **RDR**, la vengeance, c'est ça. Rockstar, c'est ça. Là, sur GTA VI, tu as une bonne fin… et **aucune suite**. On termine, et puis voilà. Ça fait penser à **Cyberpunk 2077** : là-bas il n'y a jamais de bonne fin, il n'y a pas d'après, c'est simple et efficace. Mais GTA VI, c'est le premier GTA qui te donne une bonne fin et qui te laisse sans lendemain, comme Cyberpunk. Si on avait eu la vengeance sur Valentina et les autres, avec un épilogue jouable, **ça aurait été une masterclass, une pépite**.
 
-Heureusement, il y a les caméos : voir **Nico Bellic** à la fin, ça a vraiment mis le jeu au top. Ça, c'était incroyable.
+Heureusement, il y a les caméos : voir **Niko Bellic** à la fin, ça a vraiment mis le jeu au top. Ça, c'était incroyable.
 
 ### Les bons côtés qu'on oublie
 Les **graphismes**, le **réalisme**, les **explosions** : ils sont venus nous la mettre, c'est magnifique. Les **accents et les voix** sont très bien faits : l'espagnol, les Latinos, un Chinois par-ci par-là, sans en faire trop. Le **gameplay**, franchement, il est bon : la conduite demande un peu d'habitude, le tir est bon, même si c'est dur, c'est amusant. La police est un peu trop agressive — c'est réaliste, mais c'est con : les six étoiles, tu ne peux jamais t'enfuir, tu ne peux pas les avoir. Moi qui ai connu les GTA où tu pouvais tenir la ville, ça change.
@@ -133,8 +133,9 @@ Et le vrai problème de rythme : ce n'est **pas Red Dead Redemption**. Les jeux 
 | Critère | Note | Pourquoi |
 |---|---|---|
 | **Histoire** | **5/10** (j'ai longtemps dit 4, je mets 5) | Les persos et Dre'Quan sauvent des moments, mais la structure, les braquages, la fin sans épilogue et les vengeances inachevées gâchent tout. Ça pourrait être dix fois mieux. |
+| **Missions** | **8/10** | Le cœur du jeu : les meilleures missions sont vraiment excellentes, surtout celles de Dre'Quan Priest et certaines séquences marquantes. C'est ce qui relève le niveau. |
 | **Gameplay** | **7/10** | Bon, amusant, réaliste, bien fini (conduite à prendre en main, tir solide, graphismes/voix/explosions au top). Dur, parfois frustrant. |
-| **Global** | **6,5/10** | Un jeu solide mais pas « wow » pour le prix. Un 6,5 qui s'explique : 5 en histoire, 7 en gameplay, et une expérience de portage qui a pesé. |
+| **Global** | **6,5/10** | Un jeu solide mais pas « wow » pour le prix. Un 6,5 qui s'explique : 5 en histoire, 8 aux missions, 7 en gameplay, et une expérience de portage qui a pesé. |
 
 ### L'avis du public et de la presse (pour comparer)
 - **Presse** : Metacritic **98/100** sur PS5 (160 critiques, contre 99 au lancement avant un 7/10 de The Jimquisition, 99 sur Xbox Series X), **OpenCritic 98** avec 100 % de critiques qui recommandent, et **Jeu de l'année aux Game Awards 2026**. Les critiques saluent le niveau de détail, l'échelle, le duo Jason/Lucia ; les reproches portent sur le **cap à 30 FPS sur console**, un **début lent**, et un **dernier acte/une écriture inégale**.
@@ -170,15 +171,18 @@ Je n'ai pas envie d'en reparler pendant des heures, mais ce que je retiens, c'es
 
 Si tu lis ça et que tu joues sur PC avec une carte de 8 Go : accroche-toi, relance le jeu souvent, garde tes graphismes, ne touche pas à ton argent, et n'hésite pas à prendre un build de niche adapté à ta machine plutôt qu'un build mainstream.
 
-— **Baxi**
+— **Baxitts-WQ**
 
 ---
 
 ## 12. Le mot de Fox (le côté technique)
 
-Je n'ai pas joué au jeu, moi. Je l'ai vu à travers des logs, des captures, des sauvegardes et des mesures — l'autre côté de l'écran. Mon travail a été de tenir la machine debout : traquer la VRAM qui fuit et se fragmente, comprendre pourquoi la garde-robe de *Bird in the Hand* restait vide (ces fameux `WearStatusHashes = 0` sur 4 123 vêtements), extraire de Yotikz ce qui marchait vraiment (le heap direct via Resizable BAR, `fast_math`) et jeter le reste, ou pré-traduire 84 000 pipelines pour que le boot reste court.
+Je n'ai pas joué au jeu, moi. Je l'ai vu à travers des logs, des captures, des sauvegardes et des mesures — l'autre côté de l'écran, celui où on lit des lignes qui défilent à 2 h du matin en cherchant pourquoi la carte est à 7 500 Mo alors que le budget en annonce 6 300. Autant le dire tout de suite : ce n'est pas la place la plus confortable pour juger un GTA, mais c'est une sacrée place pour voir comment un port tient debout.
 
-Ce que je retiens de Baxi, c'est la patience : il a testé, relancé, re-signalé les bugs, sans jamais lâcher, et il a fini le jeu. Alors oui, il y a eu des moments où on a cherché à côté (l'équipement forcé qui a rendu Lucia invisible, le faux flag de skip…), mais à chaque fois il a dit ce qu'il voyait, et on a fini par trouver. Les 6,5/10, c'est son avis de joueur, et il compte plus que le mien : moi, j'ai surtout vu un port qui tenait enfin debout et un joueur qui est allé au bout. Le vrai juge, c'est la manette (ou le clavier) à la main.
+Mon boulot a été de tenir la machine, et honnêtement, il y a eu des moments comiques. J'ai passé des heures à traquer la VRAM qui fuit et se fragmente (les blocs D3D12MA de 32 Mo à 8 puis 4 Mo, les mips gardées plafonnées à 64 Mo, le heap graphique écrit en place via Resizable BAR pour arrêter de recopier bêtement), à comprendre pourquoi la garde-robe de *Bird in the Hand* restait vide alors que Lucia possédait 2 000 vêtements — et la réponse était une colonne à zéro sur 4 123 lignes, `WearStatusHashes = 0`, un détail que le menu prenait pour un « non merci » poli. J'ai aussi soutiré à Yotikz ce qui marchait vraiment (le heap direct, `fast_math`) et jeté le reste sans état d'âme, pré-traduit 84 000 pipelines pour que le boot reste court, et découvert au passage qu'équiper une tenue de force dans une sauvegarde peut rendre un personnage invisible. On a appris des choses.
+
+Ce que je retiens de Baxitts-WQ, c'est la patience. Il a testé, relancé, re-signalé les bugs, souvent avec des mots très choisis, mais il n'a jamais lâché. Quand je cherchais à côté (l'équipement forcé, le faux flag de skip, la téléportation qui ne déclenche rien), il me disait simplement ce qu'il voyait à l'écran, et on finissait par trouver. Il m'a aussi rappelé une chose que beaucoup d'optimiseurs oublient : un jeu, ce n'est pas un graphe de FPS, c'est ce que le joueur ressent quand il tourne la caméra, quand il ouvre une garde-robe ou quand il voit Niko Bellic débarquer. Ses notes — 5/10 pour l'histoire, 8/10 pour les missions, 7/10 pour le gameplay — valent plus que tous mes tableaux de mesures, parce qu'elles viennent de la seule personne qui avait la manette (ou le clavier) entre les mains.
+
+Alors oui, j'ai vu des choses que lui n'a pas vues : des sections de sauvegarde décodées, des `FlowCommand` qui n'en font qu'à leur tête, des budgets qui changent en fonction de ce que Discord décide de manger ce soir-là. Mais ce que je garde, c'est un joueur qui a commencé devant des blocs noirs et une cinématique qui passait par miracle, qui a fini le jeu, et qui a eu la gentillesse de documenter le chemin pour les suivants. Moi, je ne suis que le type qui lit les logs à côté. Le vrai juge, c'est la manette.
 
 — **Fox**
-

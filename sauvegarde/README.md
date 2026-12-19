@@ -1,6 +1,6 @@
 # Sauvegarde 100 % — « La fin du chemin »
 
-Autosave finale de **Baxi** (19/12/2026), publiée telle quelle pour être rechargée plus tard.
+Autosave finale de **Baxitts-WQ** (Baxi) (19/12/2026), publiée telle quelle pour être rechargée plus tard.
 
 ## Contenu
 

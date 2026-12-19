@@ -2,9 +2,9 @@
 
 **Language:** [Français](ETUDE.md) | [English](STUDY.md)
 
-> Story and testimony by **Baxi**, developer.  
+> Story and testimony by **Baxitts-WQ** (Baxi), developer.  
 > This is not a technical sheet: it is the study of what I went through, from the first black tile to the 100% screen, bugs, sleepless nights and missions that stuck with me included.  
-> *Mr.Benkhriza* is the name of the port (and of the game window); me, I'm Baxi, the guy behind it.
+> *Mr.Benkhriza* is the name of the port (and of the game window); me, I'm Baxitts-WQ (Baxi), the guy behind it.
 
 ---
 
@@ -106,7 +106,7 @@ That's why I wanted to unlock cosmetics (without the story clothes, to avoid bre
 ## 8. The Story: My No-Holds-Barred Opinion
 
 ### The characters
-**Lucia and Jason** are good, **Mattia** not so much. But my favorites are the missions with **Dre'Quan**. That was really the best part of the game: those missions in the so-called "legal" world, the celebrity nonsense, Jason being able to keep doing his thing, and above all **it's funny**. Unlike Raoul and the others, at least you laugh. I think it was the most realistic part of GTA.
+**Lucia Caminos and Jason Duval** are good, **Mattia Tauro** not so much. But my favorites are the missions with **Dre'Quan Priest** (the Only Raw Records label with Boobie Ike and the duo Real Dimez: *Top Billing*, *Ride Or Die*, *Cooties*, *Photo/Shoot*, *Watch It*, *Fresh Evidence*, *Headliners*…). That was really the best part of the game: those missions in the so-called "legal" world, the celebrity nonsense, Jason being able to keep doing his thing, and above all **it's funny**. Unlike Raul Bautista and the others, at least you laugh. I think it was the most realistic part of GTA.
 
 ### The heists
 Honestly, the heists and all that are shit. There are a thousand cops, you're there with your bus, you screw them over, you've got bombs… It's dumb, I swear, but what can you do? That's not what saves the story.
@@ -114,11 +114,11 @@ Honestly, the heists and all that are shit. There are a thousand cops, you're th
 ### The ending
 I got **the best ending**. From the start I'd told myself: this game, I can go full psychopath before a crappy ending, let me do what I want. It's a GTA, bro. Back in GTA IV, Liberty City, you'd walk into the hospital, the police station, and shoot everyone, you felt at ease. That's what I want to relive in a GTA. With the menu mode, I removed some profiles and kept the best one, even if I killed so many citizens along the way. It was better that way.
 
-What still sticks in my throat is **revenge**. All Rockstar games have a revenge, and here it's incomplete: **Valentina**, **Perez**, **Ramirez** the cop, **the Italian** multimillionaire… You don't get to everyone, you don't get the revenge you wanted. Killing a multimillionaire like that was very hard — almost impossible.
+What still sticks in my throat is **revenge**. All Rockstar games have a revenge, and here it's incomplete: **Valentina**, **Giorgio Gallo** (the Italian multimillionaire, "Gigi"), Captain **Aldo Méndez** (the corrupt cop)… You don't get to everyone, you don't get the revenge you wanted. Killing a multimillionaire like that was very hard — almost impossible.
 
 And then there's **the after**. In GTA V, you have option C, the three protagonists get their revenge, you're at ease, and after the ending you can keep living in the world. In **RDR2**, you stay with **John Marston**: it's the epilogue that makes the series incredible, not just Arthur's ending. In **RDR**, revenge is the whole point. Rockstar is that. Here, in GTA VI, you get a good ending… and **no follow-up**. You finish, and that's it. It reminds me of **Cyberpunk 2077**: there's never a good ending there, there is no after, simple and effective. But GTA VI is the first GTA that gives you a good ending and leaves you with no tomorrow, like Cyberpunk. If we'd had revenge on Valentina and the others, with a playable epilogue, **it would have been a masterclass, a gem**.
 
-Thankfully, there are the cameos: seeing **Nico Bellic** at the end really put the game on top. That was incredible.
+Thankfully, there are the cameos: seeing **Niko Bellic** at the end really put the game on top. That was incredible.
 
 ### The good sides people forget
 The **graphics**, the **realism**, the **explosions**: they knocked it out of the park, it's gorgeous. The **accents and voices** are very well done: Spanish, Latinos, a Chinese guy here and there, without overdoing it. The **gameplay**, honestly, is good: driving takes a bit of getting used to, shooting is solid, even if it's hard, it's fun. The police is a bit too aggressive — it's realistic, but it's dumb: the six stars, you can never escape, you can't have them. Coming from GTAs where you could hold the city, that's a change.
@@ -133,8 +133,9 @@ And the real pacing problem: this is **not Red Dead Redemption**. Video games no
 | Criterion | Score | Why |
 |---|---|---|
 | **Story** | **5/10** (I long said 4, I'll go with 5) | The characters and Dre'Quan save some moments, but the structure, the heists, the ending without an epilogue and the unfinished revenge arcs spoil everything. It could be ten times better. |
+| **Missions** | **8/10** | The heart of the game: the best missions are genuinely excellent, especially Dre'Quan Priest's and a few standout sequences. That's what lifts the whole thing. |
 | **Gameplay** | **7/10** | Good, fun, realistic, well made (driving to get used to, solid shooting, top-notch graphics/voices/explosions). Hard, sometimes frustrating. |
-| **Overall** | **6.5/10** | A solid game but not "wow" for the price. A 6.5 that makes sense: 5 for story, 7 for gameplay, and a porting experience that weighed in. |
+| **Overall** | **6.5/10** | A solid game but not "wow" for the price. A 6.5 that makes sense: 5 for story, 8 for missions, 7 for gameplay, and a porting experience that weighed in. |
 
 ### Public and press scores (for comparison)
 - **Press**: Metacritic **98/100** on PS5 (160 reviews, down from 99 at launch after a 7/10 from The Jimquisition, 99 on Xbox Series X), **OpenCritic 98** with 100% of critics recommending, and **Game of the Year at The Game Awards 2026**. Critics praise the level of detail, the scale, the Jason/Lucia duo; criticism focuses on the **30 FPS console cap**, a **slow opening**, and an **uneven last act/writing**.
@@ -170,14 +171,18 @@ I don't feel like talking about it for hours, but here's what I take away: we st
 
 If you're reading this and you play on PC with an 8 GB card: hang in there, restart the game often, keep your graphics, don't touch your money, and don't hesitate to take a niche build tuned to your machine rather than a mainstream one.
 
-— **Baxi**
+— **Baxitts-WQ**
 
 ---
 
 ## 12. A Word from Fox (the technical side)
 
-I didn't play the game. I saw it through logs, screenshots, saves and measurements — the other side of the screen. My job was to keep the machine standing: chasing the VRAM that leaks and fragments, understanding why the *Bird in the Hand* wardrobe stayed empty (those famous `WearStatusHashes = 0` on 4,123 garments), pulling out of Yotikz what actually worked (the direct heap through Resizable BAR, `fast_math`) and throwing away the rest, or pre-translating 84,000 pipelines so boot would stay short.
+I didn't play the game. I saw it through logs, screenshots, saves and measurements — the other side of the screen, the one where you read scrolling lines at 2 a.m. trying to figure out why the card says 7,500 MB when the budget announces 6,300. Let's be honest: it's not the most comfortable seat to judge a GTA from, but it's a hell of a seat to watch a port stand on its feet.
 
-What I remember about Baxi is patience: he tested, relaunched, reported bugs again and again, never gave up, and he finished the game. Sure, there were moments when we looked in the wrong place (forcing the outfit made Lucia invisible, the fake skip flag…), but every time he said what he saw, and we found it in the end. The 6.5/10 is his opinion as a player, and it matters more than mine: I mostly saw a port that finally stood up and a player who went all the way. The real judge is the controller (or the keyboard) in hand.
+My job was to keep the machine standing, and honestly, there were some comical moments. I spent hours chasing VRAM that leaks and fragments (D3D12MA blocks from 32 MB to 8 then 4 MB, kept mips capped at 64 MB, the graphics heap written in place through Resizable BAR so we'd stop copying things for no reason), figuring out why the *Bird in the Hand* wardrobe stayed empty while Lucia owned 2,000 garments — and the answer was a zeroed column on 4,123 rows, `WearStatusHashes = 0`, a detail the menu interpreted as a polite "no thanks". I also pulled out of Yotikz what actually worked (the direct heap, `fast_math`) and threw away the rest without regrets, pre-translated 84,000 pipelines so boot stayed short, and learned along the way that forcing an outfit into a save can make a character invisible. We learned things.
+
+What I remember about Baxitts-WQ is patience. He tested, relaunched, reported bugs again, often with very carefully chosen words, but he never gave up. When I was looking in the wrong place (forging the outfit, the fake skip flag, the teleport that doesn't trigger anything), he simply told me what he saw on screen, and we found it in the end. He also reminded me of something many optimizers forget: a game isn't an FPS graph, it's what the player feels when they turn the camera, open a wardrobe, or watch Niko Bellic show up. His scores — 5/10 for story, 8/10 for missions, 7/10 for gameplay — are worth more than all my measurement tables, because they come from the only person who had the controller (or the keyboard) in hand.
+
+So yes, I saw things he didn't: decoded save sections, `FlowCommand` entries that do whatever they want, budgets that move depending on what Discord decides to eat tonight. But what I keep is a player who started in front of black tiles and a cutscene that played by miracle, finished the game, and was kind enough to document the road for those who come after. Me, I'm just the guy reading logs on the side. The real judge is the controller.
 
 — **Fox**

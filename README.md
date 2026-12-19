@@ -1,8 +1,8 @@
-﻿# Port Mr.Benkhriza
+# Port Mr.Benkhriza
 
 Port story-mode de GTA VI (build Xbox Series 1.0.2.1) ciblant une RTX 4060 Ti 8 Go (16 Go RAM, Resizable BAR), construit sur la couche de compatibilité open-source **LarpCity** (GPL-3.0-or-later) avec les améliorations reprises de la **v1.4-rc.1** et un profil mémoire 8 Go.
 
-**Aucun fichier de jeu n'est fourni.** Chaque utilisateur utilise sa propre copie du jeu (dossier contenant `game_scarlett_master.exe`). Aucune sauvegarde de jeu n'est nécessaire pour utiliser le port ; la sauvegarde 100 % publiée par Baxi se trouve dans `sauvegarde/100/` (voir `sauvegarde/README.md`). Le récit humain du parcours est dans [`ETUDE.md`](ETUDE.md) (français) ou [`STUDY.md`](STUDY.md) (english).
+**Aucun fichier de jeu n'est fourni.** Chaque utilisateur utilise sa propre copie du jeu (dossier contenant `game_scarlett_master.exe`). Aucune sauvegarde de jeu n'est nécessaire pour utiliser le port ; la sauvegarde 100 % publiée par Baxitts-WQ se trouve dans `sauvegarde/100/` (voir `sauvegarde/README.md`). Le récit humain du parcours est dans [`ETUDE.md`](ETUDE.md) (français) ou [`STUDY.md`](STUDY.md) (english).
 
 ---
 
