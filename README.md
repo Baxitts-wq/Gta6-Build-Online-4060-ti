@@ -1,88 +1,115 @@
 ﻿# Port Mr.Benkhriza
 
-Port story-mode pour GTA VI (build Xbox Series 1.0.2.1), profil RTX 4060 Ti 8 Go. BÃ¢ti sur la couche de compatibilitÃ© open-source LarpCity (GPL-3.0-or-later), avec les amÃ©liorations reprises de la v1.4-rc.1 et les rÃ©glages 8 Go.
+Port story-mode de GTA VI (build Xbox Series 1.0.2.1) ciblant une RTX 4060 Ti 8 Go (16 Go RAM, Resizable BAR), construit sur la couche de compatibilité open-source **LarpCity** (GPL-3.0-or-later) avec les améliorations reprises de la **v1.4-rc.1** et un profil mémoire 8 Go.
 
-**Aucun fichier de jeu n'est fourni.** Chaque utilisateur utilise sa propre copie du jeu (dossier contenant `game_scarlett_master.exe`). Aucune sauvegarde n'est incluse.
+**Aucun fichier de jeu n'est fourni.** Chaque utilisateur utilise sa propre copie du jeu (dossier contenant `game_scarlett_master.exe`). Aucune sauvegarde, cache ou donnée personnelle n'est inclus dans ce dépôt.
 
-## Ce que contient ce port
+---
 
-- Base LarpCity 1.3.1-rc.4 + travail FARE (FARE dÃ©sactivÃ© par dÃ©faut : `LARP_FOX_FARE_TEXTURE=0`).
-- AmÃ©liorations reprises de LarpCity v1.4-rc.1 :
-  - dÃ©tile par bandes multi-threads (`#3635`) et dÃ©codage BCPack rapide AVX2/BMI2 (`fast-bcpack 0.2.0`)
-  - rafraÃ®chissement du menu F10 3,5Ã— plus rapide (`#5165`)
-- Titre de fenÃªtre et journal : **Mr.Benkhriza**.
-- Kerosene 0.11.1-alpha (officiel) + ViceHook 0.3.3 fournis dans `Larp\mods\`.
-- Commandes AZERTY, camÃ©ra souris directe, tir/visÃ©e instantanÃ©s, FG interne DLSS 2x (empilable avec Lossless Scaling Ã—2 via `Ctrl+Alt+S`).
-- Profil 8 Go : budget streaming 3000 Mio, cible carte 6200 Mio, alias pool activÃ©.
+## 1. Contenu du port
 
-## Installation
+- Base LarpCity 1.3.1-rc.4 + travail FARE (désactivé par défaut : `LARP_FOX_FARE_TEXTURE=0`).
+- **Optimisations v1.4 reprises** :
+  - détile par bandes multi-threads (`#3635`) et décodage BCPack rapide AVX2/BMI2 (`fast-bcpack 0.2.0`) ;
+  - rafraîchissement du menu F10 ~3,5× plus rapide (`#5165`) ;
+  - comptage des draws par liste au lieu d'un atomique partagé (`#6453`) ;
+  - seconde chance des vues gardées redemandées (`#3438`) ;
+  - rétention du warm manifest à travers les réglages runtime (`#6640/#6448`), manifeste warm par identité validée ;
+  - `#2416` : réutilisation `HostList::list7`, `keep_pipeline` sous un seul verrou, `SentObjects` TLS, skip des *viewed* vides ;
+  - `#3751` : priorité HIGHEST des threads d'enregistrement (`LARP_OPT_RECORD_PRIORITY=1`) ;
+  - `#5690` : pression mémoire évaluée à chaque frame, heaps de textures 32 Mo sur cartes <10 Gio, marge budget 1/32 ;
+  - `#6364` : cache des index RT décodés par BLAS `ALLOW_UPDATE`, réutilisé sur les mises à jour en place ;
+  - `#6757` : suppression des barrières UAV globales redondantes dans le post-build RT ;
+  - `#6458` : rétention des pipelines du chargement du monde par défaut (plafonds par tête de commit).
+- **Blocs D3D12MA 4 Mo** sur cartes <10 Gio (au lieu de 32 Mo) pour limiter la VRAM libre piégée dans les heaps de textures.
+- **Plafond des mips gardées à 64 Mo** (`LARP_KEPT_MIPS_MB=64`).
+- **Sweep des slots « kept » obsolètes** dans la couche descripteurs (`LARP_SWEEP_STALE_KEPT`).
+- **Extractions de Yotikz v2.13** (testé et rejeté comme base, seules les briques utiles ont été reprises) :
+  - **heap graphique écrit en place via Resizable BAR** : le heap `GPU_UPLOAD` mappé par le CPU (`LARP_HEAP_DIRECT`, actif par défaut) — plus de copies ni d'attentes de copy queue pour le heap graphique du titre ;
+  - **`fast_math`** (`LARP_FAST_MATH=1`) : produit legacy et conversion f16 calculés côté hôte dans les shaders. Activé avec un **cache de pipelines pré-traduit** (la modification du traducteur invalide les ~84 000 pipelines : ~30 min de traduction unique en sandbox, puis boot normal ~1 min 40) ;
+  - `stream_follow` (budget de streaming dynamique) **testé puis retiré** : faisait chuter le pool jusqu'à 1 500 Mo sans gain de FPS ;
+  - options runtime testées sans gain puis retirées : `LARP_TEXTURE_AT_CACHE`, `LARP_DESCRIPTOR_STRIPES`, `LARP_PACK_COPIES`.
+- **Titre de fenêtre et journal** : **Mr.Benkhriza**.
+- **Kerosene 0.11.1-alpha** (officiel) + **ViceHook 0.3.3** dans `Larp\mods\`.
+- **Contrôles AZERTY** : caméra souris directe, tir/visée instantanés (pas de rampe de gâchette), frein à main ESPACE, klaxon/nitro CTRL, saut/valider ESPACE (A), sprint SHIFT (L3), recharger/accroupi/retour R/C (B), regarder derrière B (R3), mêlée/refuser T (X), TAB roue des armes.
+- **Frame generation interne DLSS 2x** (MFG unlocker Ada intégré ; empilable avec Lossless Scaling ×2).
+- Profil 8 Go : budget streaming 3000 Mio, cible carte 6200 Mio, alias pool activé.
 
-1. TÃ©lÃ©charger ce dÃ©pÃ´t (ZIP ou clone), hors OneDrive.
-2. Ouvrir `Larp\game-dir.txt` et mettre **une seule ligne** : le chemin de votre dossier de jeu (celui qui contient `game_scarlett_master.exe`).
-3. Double-cliquer `Jouer-Fox-Online.cmd`.
-   - Premier lancement : compilation des pipelines (quelques minutes, une fois). Les suivants rechargent le cache `Larp\cache\`.
-   - Sauvegardes crÃ©Ã©es dans `PlayerData\`.
+---
 
-## Commandes
+## 2. Installation
 
-- DÃ©placement **ZQSD**, souris directe (pas de recentrage).
-- Kerosene : **Home** (ou **F4**).
-- `Ctrl+Alt+S` : Lossless Scaling Ã—2 en plus du FG interne 2x.
+1. Télécharger ce dépôt (ZIP ou clone), hors OneDrive.
+2. Ouvrir `Larp\game-dir.txt` et y mettre **une seule ligne** : le chemin du dossier de jeu (celui qui contient `game_scarlett_master.exe`).
+3. Double-cliquer `Jouer-Fox-Online.cmd` (ou `Jouer-MR.Benkhriza.cmd` pour le lanceur personnel complet).
+   - Premier lancement : traduction/compilation des pipelines (quelques minutes à ~30 min selon le cache ; une seule fois). Les suivants rechargent `Larp\cache\`.
+   - Sauvegardes créées dans `PlayerData\`.
 
-## DÃ©pannage
+---
 
-- Lancer Ã©choue : vÃ©rifier `Larp\game-dir.txt`.
-- Supprimer `Larp\cache\` force une recompilation complÃ¨te (Ã  Ã©viter : lent).
-- Ne pas empiler deux versions de Kerosene dans `Larp\mods`.
+## 3. Performances mesurées (RTX 4060 Ti 8 Go, 1920×1080, DLSS Balanced, RT bas)
 
-## Licences
+| Configuration | Scène | FPS natifs moyens | Notes |
+|---|---|---|---|
+| Base + ports v1.4 + VRAM 8 Mo, apps fermées (budget ~6,75 Go) | Session mixte 30 min | **27,94** (min 20,1 / max 37,8) | Dense ~22,6 fps (~8 500–9 200 draws), léger ~32,6 fps (max 37,8), 0 crash, carte 6 324–6 558 Mo sous budget |
+| Binaire `1B75EB31` (fast_math + heap direct BAR + blocs 4 Mo + mips 64) | Dense rue ATAX GYM, 30 min, apps bureau ouvertes (budget ~6,3 Go) | **20,45** (17,6–21,8) | ~9 000 draws, carte ~6 460 Mo, GPU 93–100 % occupé |
+| Même binaire, frame generation coupée (test) | Dense | ~21,9 (20,6–23,6) | Carte sous budget ; FG 2x coûte ~1,5 fps et ~200 Mo, mais la scène dense reste GPU-bound |
 
-LarpCity : GPL-3.0-or-later. Kerosene : MIT. ViceHook : MIT. Voir les fichiers `LICENSE` / notices dans `Larp\`.
+- Le coût dense reste dominé par le GPU (draws, RT bas, streaming) ; `fast_math` et le heap direct BAR apportent ~+1 à +4 fps selon la scène.
+- **Bug VRAM des longues sessions** : après 15–20 min de jeu en mouvement (ou 3 h 30 dans le même processus), la mémoire libre piégée dans les heaps D3D12MA monte de ~300 Mo à ~1,3 Go (et ~1,1 Go partagés), la carte dépasse le budget (ex. 7 413–7 575 Mo pour 6 772 Mo) et les FPS s'effondrent à 7–15. Redémarrer le jeu remet les compteurs à zéro.
 
+---
 
+## 4. Sauvegardes, déblocages et outillage
 
+Le dépôt ne contient aucune sauvegarde. Les manipulations ci-dessous ont été faites localement avec un moteur d'édition de sauvegardes Xbox (décodage/encodage, vérification d'en-tête et aller-retour) :
 
+- **Cosmétiques** : ajout des vêtements/accessoires du catalogue non tagués « story » (pour ne pas bloquer les missions), montres de luxe incluses, états de déblocage des vêtements possédés remis à 15 quand nécessaire.
+- **Défis** : 80/80 débloqués ; **cheats/planches** : 62/62 débloqués (persistés par les sauvegardes écrites par le jeu).
+- **Véhicules de shop** liés aux quêtes/achievements : débloqués via les défis/cheats ; aucune modification des valeurs d'argent du joueur.
+- **Correctif garde-robe** : les lignes de vêtements ajoutées par script avaient `WearStatusHashes = 0` alors que le jeu écrit toujours un état de port (`0x44e21c90` = base) pour un vêtement possédé ; les 4 123 lignes ont été corrigées → la garde-robe de la mission *Bird in the Hand* a pu afficher les tenues.
+- **Objectif 100 %** : réalisation par modules d'édition (compendium animaux/armes/véhicules, découverte, gyms, activités/méditations, braquages, activités2/races/stand de tir/jeux, paniers, véhicules, gangs, collectibles, missions annexes, cascades) puis forçage des pourcentages en cache des 5 lignes non éditables (WAiNK, découvertes sous-marines, magazines, 2 lignes flamingos/playlists) et recalcul de la figure globale `100% COMPLETION` → **35/35 lignes à 100 %, overall 100,0 cohérent**.
 
-- Ports v1.4-rc.1 supplémentaires (17/12) : comptage des draws par liste au lieu d'un atomique partagé (#6453), seconde chance des vues gardées redemandées (#3438), rétention du warm manifest à travers les réglages runtime (#6640/#6448). Binaire A81ADCD2.
+---
 
+## 5. Retour d'expérience de la session de test (16–19/12/2026)
 
-- Ports v1.4 (17/12) : #2416 (reutilisation list7, keep_pipeline sous un verrou, SentObjects TLS, skip viewed vide) et #3751 (LARP_OPT_RECORD_PRIORITY=1 actif dans le lanceur). Binaire 7F57788F. Mesure A81ADCD2 30 min : 21,07 FPS moyens natifs (16,7-26,6), VRAM 6,5->7,1 Go pour ~6,6 Go de budget, aucun crash.
+- **Contrôles** : bug des dialogues accepter/refuser corrigé (ESPACE = A/valider, T = X/refuser, R/C = B/retour) ; vérifié sur les invites de mission.
+- **Sauvegarde** : restauration d'une sauvegarde manuelle + déblocages, puis progression normale (autosaves du jeu) ; autosave qui échouait corrigé (popup transitoire + diagnostic ajouté dans `xgamesave.rs`).
+- **VRAM** : fragmentation corrigée par blocs D3D12MA 8 Mo puis 4 Mo ; sessions stables sous budget quand les autres applications du bureau ne consomment pas ~2 Go de VRAM. Le bug de fuite sur très longues sessions reste ouvert.
+- **Yotikz v2.13** : installé séparément et testé ; rejeté comme base par l'utilisateur (plus de bugs et moins bon rendu perçu). Seules ses briques utiles ont été extraites (heap direct BAR, `fast_math`).
+- **`fast_math`** : la modification du traducteur de shaders change la clé de tout le cache (~84 000 pipelines). Solution : pré-traduction complète dans une sandbox avec cache dédié (~30 min), puis fusion du cache ; activation propre dans le lanceur.
+- **Mission *Bird in the Hand* (garde-robe vide)** : diagnostic long par élimination — l'ajout de l'outfit de mission, l'équipement forcé et un faux flag de complétion n'ont rien résolu (l'équipement forcé rendait même Lucia invisible, annulé). Cause réelle : `WearStatusHashes = 0` sur les 4 123 vêtements ajoutés → corrigé en état `base`. La mission a ensuite été terminée normalement.
+- **Fin de partie** : histoire terminée à 100 % ; avis de l'utilisateur : histoire ~4/10 (fin sans épilogue jouable, pas de « vie après la fin » contrairement à GTA V/RDR2, vengeances/arcs secondaires expédiés), gameplay ~7/10, note globale **6,5/10** — produit solide mais pas « wow » pour le prix.
+- **Crash/freeze de fin de session** : run de 3 h 30 dans le même processus, carte à 7 413 Mo pour 6 779 Mo de budget juste avant le gel → lié au bug VRAM des longues sessions.
 
+---
 
-- Port v1.4 #5690 (17/12) : pression memoire passee a chaque frame, heaps textures 32 Mo sur cartes <10 Gio, marge budget 1/32 (min 160 Mo), plancher pager 2400 Mo. Binaire E3DCA700.
+## 6. Limites connues
 
+- Scène dense : ~20–23 fps natifs (la cible >28 fps moyens n'est atteinte qu'en session mixte avec budget VRAM dégagé).
+- Fuite/fragmentation VRAM après ~15–20 min de jeu suivi ou >3 h de processus → redémarrer le jeu.
+- La fin de l'histoire ne propose pas d'épilogue jouable (choix du jeu, pas du port).
+- Toute modification des sources `larp-shader` invalide les ~84 000 pipelines en cache (re-traduction complète ~30 min).
 
-- Correctif 17/12 : suppression d'un appel duplique a l'allocateur de textures dans le port #5690 (32 Mo effectif sur <10 Gio). Binaire 497CC443.
+---
 
+## 7. Crédits et licences
 
-- 18/12 : blocs D3D12MA 8 Mo sur cartes <10 Gio (au lieu de 32 Mo) pour reduire la VRAM libre piegee dans les heaps (1,7 Go observes sur session longue). Binaire 50808E32.
+- LarpCity : GPL-3.0-or-later.
+- Kerosene : MIT. ViceHook : MIT.
+- Voir `LICENSE` et les notices dans `Larp\`.
 
+## 8. Historique des binaires
 
-- 18/12 : port v1.4 #6364 adapte a la base : cache des index RT decodes par BLAS ALLOW_UPDATE reutilise sur les updates en place (supprime ~100-150 dispatchs/frame). Binaire 75779725.
-
-
-- 18/12 : #6757 adapte : suppression des barrieres UAV globales redondantes dans give_sizes (post-build RT). Binaire 94369926.
-
-
-- 18/12 : optimisations soutirees de Yotikz v2.13 : heap graphique ecrit en place via Resizable BAR (heap GPU_UPLOAD, plus de copies copy queue) et LARP_FAST_MATH=1 (produit/conversion 16 bits hote dans les shaders). Binaire F2E9CAC1.
-
-
-
-- 18/12 : LARP_FAST_MATH retire du build par defaut (cela forcait une re-traduction complete des shaders) ; patch conserve dans G:/GtaBench/fastmath-yotikz-v2.13.patch. Heap direct Resizable BAR conserve. Binaire EB0432D9.
-
-
-
-
-- 18/12 : test de stream_follow (Yotikz) non concluant : baisse le pool jusqu'a 1500 Mo sans gagner de FPS (22,7) -> retire, binaire EB0432D9 (heap direct seul) replace.
-
-
-- 18/12 : blocs D3D12MA 4 Mo sur cartes <10 Gio (au lieu de 8 Mo) pour reduire encore la VRAM libre piegee. Binaire 9B1335AB.
-
-
-
-
-- 18/12 : LARP_FAST_MATH teste puis retire : la modification du traducteur force la recompilation complete des 84 000 pipelines (tres long, >30 min, seulement 500 shaders/460 blobs en 10 min) ; patch conserve G:/GtaBench/fastmath-yotikz-v2.13.patch (experimental). Binaire actif 9B1335AB (blocs 4 Mo, mips 64 Mo, heap direct Resizable BAR).
-
-
-- 18/12 soir : fast_math active (LARP_FAST_MATH=1, patch Yotikz) avec cache de pipelines pre-traduite (24,3 Go) ; binaire 1B75EB31 + blocs 4 Mo + mips 64 Mo + heap direct BAR. Mesure 30 min monde : 20,45 fps moyens (17,6-21,8), CPU-bound (~9 000 draws, attente GPU 6-10 ms sur 48 ms).
-
+| Binaire (SHA-256, 8 premiers) | Contenu |
+|---|---|
+| `A81ADCD2` / `7F57788F` | Ports v1.4 #6453/#3438/#6640/#6448 puis #2416/#3751 |
+| `E3DCA700` / `497CC443` | #5690 pression mémoire par frame + fix allocateur |
+| `50808E32` | Blocs D3D12MA 8 Mo (<10 Gio) |
+| `75779725` | #6364 cache index RT décodés |
+| `94369926` | #6757 barrières UAV RT |
+| `F2E9CAC1` → `EB0432D9` | Heap direct Resizable BAR (Yotikz), fast_math retiré puis conservé en patch |
+| `9B1335AB` | Blocs D3D12MA 4 Mo + `LARP_KEPT_MIPS_MB=64` |
+| `1B75EB31` | `fast_math` activé avec cache pré-traduit (binaire actif de référence) |
+| `2C3CECA8` | Build expérimental fast_math sans cache (abandonné) |
