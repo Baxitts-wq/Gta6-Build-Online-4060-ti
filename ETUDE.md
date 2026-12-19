@@ -1,5 +1,7 @@
 ﻿# Étude du parcours : finir GTA VI sur PC avec le port Mr.Benkhriza
 
+**Langue :** [Français](ETUDE.md) | [English](STUDY.md)
+
 > Récit et témoignage de **Baxi**, développeur.  
 > Ce document n'est pas une fiche technique : c'est l'étude de ce que j'ai vécu, de la première ligne noire à l'écran 100 %, en passant par les bugs, les nuits blanches et les missions qui m'ont marqué.  
 > *Mr.Benkhriza* est le nom du port (et de la fenêtre du jeu) ; moi, je suis Baxi, le gars derrière.
@@ -169,4 +171,14 @@ Je n'ai pas envie d'en reparler pendant des heures, mais ce que je retiens, c'es
 Si tu lis ça et que tu joues sur PC avec une carte de 8 Go : accroche-toi, relance le jeu souvent, garde tes graphismes, ne touche pas à ton argent, et n'hésite pas à prendre un build de niche adapté à ta machine plutôt qu'un build mainstream.
 
 — **Baxi**
+
+---
+
+## 12. Le mot de Fox (le côté technique)
+
+Je n'ai pas joué au jeu, moi. Je l'ai vu à travers des logs, des captures, des sauvegardes et des mesures — l'autre côté de l'écran. Mon travail a été de tenir la machine debout : traquer la VRAM qui fuit et se fragmente, comprendre pourquoi la garde-robe de *Bird in the Hand* restait vide (ces fameux `WearStatusHashes = 0` sur 4 123 vêtements), extraire de Yotikz ce qui marchait vraiment (le heap direct via Resizable BAR, `fast_math`) et jeter le reste, ou pré-traduire 84 000 pipelines pour que le boot reste court.
+
+Ce que je retiens de Baxi, c'est la patience : il a testé, relancé, re-signalé les bugs, sans jamais lâcher, et il a fini le jeu. Alors oui, il y a eu des moments où on a cherché à côté (l'équipement forcé qui a rendu Lucia invisible, le faux flag de skip…), mais à chaque fois il a dit ce qu'il voyait, et on a fini par trouver. Les 6,5/10, c'est son avis de joueur, et il compte plus que le mien : moi, j'ai surtout vu un port qui tenait enfin debout et un joueur qui est allé au bout. Le vrai juge, c'est la manette (ou le clavier) à la main.
+
+— **Fox**
 
